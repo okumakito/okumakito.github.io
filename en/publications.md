@@ -8,7 +8,7 @@ Journal papers
 
 <!--
 
-* M. Yokoyama, Y. Watanabe, H. Honoki, M. Oku, M.R. Aslam, S. Inagawa, Y. Morinaga, M.T. Hoai, P. Chimaobi, S. Watanabe, H. Hatta, T. Kado, A. Nishimura, M. Bilal, S. Jabbar, H. Niimi, T. Nakagawa, I. Usui, K. Hirabayashi, M. Kato, K. Tobe, S. Fujisaka: Alistipes indistinctus prevents obesity by suppressing intestinal CD36 in high-fat diet-fed mice (in preparation).
+* M. Yokoyama, Y. Watanabe, H. Honoki, M. Oku, M.R. Aslam, S. Inagawa, Y. Morinaga, M.T. Hoai, P. Chimaobi, S. Watanabe, H. Hatta, T. Kado, A. Nishimura, M. Bilal, S. Jabbar, H. Niimi, T. Nakagawa, I. Usui, K. Hirabayashi, M. Kato, K. Tobe, S. Fujisaka: Alistipes indistinctus attenuates diet-induced obesity with reduced intestinal CD36 expression (in preparation).
 
 * K. Kumagae, T. Nakakuki, M. Oku, J. Imura, K. Aihara: Predicting and preventing pathological oscillations in systems with antithetic integral feedback toward ultra-early disease detection and intervention, Sci. Rep. (accepted).
 
